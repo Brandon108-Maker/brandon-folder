@@ -11,8 +11,8 @@ body {
     flex-direction: column;
     justify-content: space-between;
     align-items: center;
-    background-color: rgb(20, 71, 83);
-    color: rgb(204, 35, 35);
+    background-color: rgb(240, 227, 227);
+    color: rgb(197, 127, 127);
     font-family: monospace;
     text-align: center;    
 }
@@ -28,9 +28,9 @@ header h1,
         left: 0;
         width: 150px;
         height:100vh;
-        background: #362307;
-        color: #eedbb8;
-        border-right: 4px solid #eedbb8;
+        background: #df4545;
+        color: #d6d1c8;
+        border-right: 4px solid #f7f4ef;
         padding: 24px 14px;
         text-align: left;
     }
@@ -73,8 +73,8 @@ header h1,
         width: 170px;
         height: 205px;
         margin: 0 auto;
-        background-color: #fff0c2;
-        border-left: 6px solid #976123;
+        background-color: #135518be;
+        border-left: 6px solid #dfdfdf;
         padding: 34px 16px 20px 22px;
         transform: rotate(-3deg);
         box-shadow: inset 14px 0 18px -10px rgba(0, 0, 0, 0.4), 0 6px 14px rgba(0, 0, 0, 0.4);
@@ -165,4 +165,16 @@ figcaption {
     }
     #left-drawer:hover {
         transform: translatex(-165px)
+        
+    }
+     #right-drawer {
+        top: 25px;
+        right: -24px;
+        width: 200px;
+        height: 210px;
+        padding-left: 30px;
+        padding-right: 32px;
+    }
+    #right-drawer:hover {
+        transform: translatex(165px)
     }
